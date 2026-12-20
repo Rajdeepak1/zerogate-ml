@@ -16,7 +16,7 @@ Standard cloud inference endpoints waste up to 80% of their compute budget idlin
 | Lifecycle State | Wake-Up Latency | Compute Resource Usage |
 | :--- | :--- | :--- |
 | **Hot (Running)** | `0.0 ms` | 100% RAM, Active CPU |
-| **Warm Freeze (Paused)** | **`33.29 ms`** | 100% RAM, **0.0% CPU** |
+| **Warm Freeze (Paused under stress)** | **`33.29 ms`** | 100% RAM, **0.0% CPU** |
 | **Cold Boot (Stopped)** | `~3,200 ms` | **0 MB RAM, 0% CPU** |
 
 ##  Quickstart (Local Development)
